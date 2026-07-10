@@ -1,0 +1,12 @@
+DEV;Alice Souza;16;RM93412;Java
+DESIGN;Bruno Lima;17;RM93555;Figma
+DEV;Carlos Eduardo;12;RM92111;Python
+DEV;Daniela Reis;22;RM94123;JavaScript
+DESIGN;Eduardo Costa;15;RM95111
+INVALIDO;Gabi;18;RM123
+DEV;Fabio Santos;19;RM93222;C#
+DESIGN;Giovanna Dias;14;RM96321;Photoshop
+DESIGN;Henrique Rocha;25;RM91222;Illustrator
+DEV;Igor Gomes;dezesseis;RM95432;Go
+DEV;Julia Mendes;18;RM98765;Kotlin
+DESIGN;Lucas Silva;13;RM99999;Canva
