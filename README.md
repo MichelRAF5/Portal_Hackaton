@@ -16,8 +16,6 @@ Este sistema foi desenvolvido como uma atividade acadêmica para a unidade curri
 
 * Para verificar a exibição da lista de participantes aprovados acesse http://localhost:8080/hackaton/aprovados
 
-## 4- Arquivos gerados
-
-* O método de relatório gera dois arquivos de log na pasta local:
+>O método de relatório gera dois arquivos de log na pasta local:
 <br>Aprovados: `inscricoes/aprovados_hackaton.txt`
 <br>Pendências: `inscricoes/pendencias_inscricao.txt`
